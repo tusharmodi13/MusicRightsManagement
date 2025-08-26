@@ -1,0 +1,7 @@
+[network]
+name = "testnet"
+stacks_node_rpc_address = "https://api.testnet.hiro.so"
+deployment_fee_rate = 10
+
+[accounts.deployer]
+mnemonic = "manage useless gun despair skin neglect melody ostrich royal budget basic first convince unit twin imitate distance since pioneer truth tent endorse trigger upset"
