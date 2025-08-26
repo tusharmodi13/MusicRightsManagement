@@ -47,6 +47,7 @@ We aim to democratize music distribution and ensure that creators receive fair c
 
 ## Contract Address Details
 Contract ID: ST3731GV6TFM446XQ13W9QF2W10KS3Y08BMC1A5AE.MusicRightsManagement
+![alt text](image.png)
 
 ---
 
